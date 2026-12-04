@@ -1,6 +1,6 @@
 {% set name = "brainreg" %}
 {% set version = "1.0.17" %}
-{% set python_min = "3.11" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
